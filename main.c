@@ -197,7 +197,7 @@ static const cy_stc_sysint_t lin_irq_cfg =
 {
     /* On M4CPUSS v2 the interrupt source packs the NVIC mux channel (bits 16+)
      * with the system interrupt source (bits 0-15). */
-    .intrSrc      = (IRQn_Type)(((uint32_t)LIN_NVIC_MUX << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | (uint32_t)LIN_IRQ_SRC),
+    .intrSrc      = (cy_sysint_int_src_t)(((uint32_t)LIN_NVIC_MUX << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | (uint32_t)LIN_IRQ_SRC),
     .intrPriority = 3u,
 };
 

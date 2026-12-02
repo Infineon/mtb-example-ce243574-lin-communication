@@ -10,7 +10,7 @@ A single application source implements **both** LIN nodes of the example network
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-ce243574-lin-communication)
 
-[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDM1NzQiLCJTcGVjIE51bWJlciI6IjAwMi00MzU3NCIsIkRvYyBUaXRsZSI6IkxJTiBjb21tdW5pY2F0aW9uIiwicmlkIjoid2FueXUubGluQGluZmluZW9uLmNvbSIsIkRvYyB2ZXJzaW9uIjoiMS4wLjAiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiQVVUTyIsIkRvYyBGYW1pbHkiOiJBVVRPIE1DVSJ9)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDM1NzQiLCJTcGVjIE51bWJlciI6IjAwMi00MzU3NCIsIkRvYyBUaXRsZSI6IkxJTiBjb21tdW5pY2F0aW9uIiwicmlkIjoid2FueXUubGluQGluZmluZW9uLmNvbSIsIkRvYyB2ZXJzaW9uIjoiMS4xLjAiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiQVVUTyIsIkRvYyBGYW1pbHkiOiJBVVRPIE1DVSJ9)
 
 ## Requirements
 
@@ -52,10 +52,9 @@ GND    | J14-3
 
 Connect the board's on-board LIN transceiver connector (LIN0) to the other LIN node, configured for 19.2 kbps. The counterpart can be:
 
-- A second kit programmed with this example built in the opposite role (one board as master, one board as slave).
 - An external LIN analyzer or interface that can take the opposite role.
 
-   **Note:** In this code example, a **PCAN-USB Pro FD** interface running **PLIN-View Pro** is used as the counterpart node.
+   **Note:** In this code example, a **PCAN-USB Pro FD** interface running **PLIN-View Pro** is used as the counterpart node. 
 
 ## Software setup
 
@@ -380,6 +379,7 @@ Document title: *CE243574 - LIN communication*
  | Version | Description of change |
  | ------- | --------------------- |
  | 1.0.0   | New code example      |
+ | 1.1.0   | Updated README.md     |
 
 <br>
 
